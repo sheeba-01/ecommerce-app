@@ -12,14 +12,14 @@ const sampleProducts = [
   { id: 8, name: "Product 8", price: 120.99, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfsMkVSPeaUVo9Y50sCq6bqd0awjKzHitx5g&s" },
   { id: 9, name: "Product 9", price: 150.99, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjowNdzuQ1806bzW7r8hxIomff353vr7_wtw&s" },
   { id: 10, name: "Product 10", price: 200.99, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtU67a3bFFJ8py_NbwHVot62ePJ61LUB1HOw&s" },
-  { id: 11, name: "Product 10", price: 200.99, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_sjfugc9FFJvaYkFJ2iIC4NQv2b3v3cxG-g&s" },
-  { id: 12, name: "Product 10", price: 200.99, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToUrtkF9b2NuAr25wt8LXum_gXRk0xaqO--Q&s" },
+  { id: 11, name: "Product 11", price: 200.99, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_sjfugc9FFJvaYkFJ2iIC4NQv2b3v3cxG-g&s" },
+  { id: 12, name: "Product 12", price: 200.99, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToUrtkF9b2NuAr25wt8LXum_gXRk0xaqO--Q&s" },
 ];
 
 const Products = () => {
   return (
     <div className="px-6 py-4">
-      <h1 className="text-3xl font-bold text-center my-6">All Products</h1>
+      <h1 className="text-3xl font-bold text-center my-6"> Featured Products</h1>
       <ProductList products={sampleProducts} />
     </div>
   );

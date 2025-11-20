@@ -109,6 +109,13 @@ const Navbar = () => {
         >
           Products
         </span>
+          {/* ⭐ about Link */}
+        <span
+          className="text-xl font-medium text-gray-800 cursor-pointer hover:text-blue-600"
+          onClick={() => navigate("/about")}
+        >
+          about us
+        </span>
 
         {/* ⭐ Cart with badge */}
         <div className="relative cursor-pointer" onClick={() => navigate("/cart")}>

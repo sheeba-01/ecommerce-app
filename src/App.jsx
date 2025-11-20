@@ -24,6 +24,12 @@ import Home from "./pages/Home";
 import Cart from "./pages/Cart";
 import Products from "./pages/Products";
 import Footer from "./components/Footer";
+import About from "./pages/About";
+import Electronics from "./pages/Electronics";
+import Fashion from "./pages/Fashion";
+import Beauty from "./pages/Beauty";
+import HomeDecor from "./pages/HomeDecor";
+
 // import ProductDetails from "./pages/ProductDetails.jsx";
 
 
@@ -38,6 +44,12 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/cart" element={<Cart />} />
         <Route path="/products" element={<Products />} />
+        <Route path="/about" element={<About />} />
+         <Route path="/electronics" element={<Electronics />} />
+        <Route path="/fashion" element={<Fashion />} />
+        <Route path="/beauty" element={<Beauty />} />
+        <Route path="/home-decor" element={<HomeDecor />} />
+
         {/* <Route path="/product/:id" element={<ProductDetails />} /> */}
 
 
